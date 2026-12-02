@@ -1,8 +1,8 @@
 Name: fapg
 Summary: Fast Audio Playlist Generator
 Version: 0.45
-Release: 1
-Url: https://royale.zerezo.com/fapg/
+Release: 2
+Url: http://royale.zerezo.com/fapg/
 Source: http://royale.zerezo.com/%{name}/%{name}-%{version}.tar.gz
 Group: Sound
 License: GPL
